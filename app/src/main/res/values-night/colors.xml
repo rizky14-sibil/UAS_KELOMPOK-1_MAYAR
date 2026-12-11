@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors (Deep Forest Theme) -->
+
+    <!-- Primary: Vibrant Forest Green for Dark Background -->
+    <color name="brand_primary">#42A384</color>
+    <color name="brand_primary_dark">#2B7A61</color>
+    <color name="brand_on_primary">#0E261E</color>
+    <color name="brand_primary_container">#1A4739</color>
+    <color name="brand_on_primary_container">#D4EBE3</color>
+
+    <!-- Legacy compatibility aliases -->
+    <color name="brand_orange">#42A384</color>
+    <color name="brand_orange_dark">#68BFA2</color>
+    <color name="brand_orange_light">#8CD4BC</color>
+
+    <!-- Accent / Secondary: Terracotta Warm Orange for Dark Mode -->
+    <color name="brand_accent">#E57D47</color>
+    <color name="brand_secondary">#E57D47</color>
+    <color name="brand_on_secondary">#261005</color>
+    <color name="brand_secondary_container">#3E1E0F</color>
+    <color name="brand_on_secondary_container">#FCDBCB</color>
+
+    <!-- Background & Surface: Dark Forest Night -->
+    <color name="app_background">#121C18</color>
+    <color name="app_surface">#1A2822</color>
+    <color name="app_on_surface">#EAEFEA</color>
+    <color name="app_surface_variant">#24362E</color>
+    <color name="app_on_surface_variant">#A3B5AC</color>
+    <color name="app_outline">#2E4239</color>
+
+    <!-- Badges & Accents -->
+    <color name="star_gold">#E57D47</color>
+    <color name="badge_bg">#361F15</color>
+    <color name="badge_text">#E57D47</color>
+</resources>

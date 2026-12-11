@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Forest Green, Warm Ivory & Terracotta Palette -->
+
+    <!-- Primary: Deep Forest Green -->
+    <color name="brand_primary">#1B4D3E</color>
+    <color name="brand_primary_dark">#12382C</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#E3ECE8</color>
+    <color name="brand_on_primary_container">#0D2820</color>
+
+    <!-- Legacy compatibility aliases -->
+    <color name="brand_orange">#1B4D3E</color>
+    <color name="brand_orange_dark">#12382C</color>
+    <color name="brand_orange_light">#266B57</color>
+
+    <!-- Accent / Secondary: Terracotta Warm Orange -->
+    <color name="brand_accent">#D96B32</color>
+    <color name="brand_secondary">#D96B32</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+    <color name="brand_secondary_container">#FDF0EA</color>
+    <color name="brand_on_secondary_container">#4A1D06</color>
+
+    <!-- Background & Surface: Warm Ivory / Cream -->
+    <color name="app_background">#FAF6EE</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="app_on_surface">#1A2420</color>
+    <color name="app_surface_variant">#F2EDE2</color>
+    <color name="app_on_surface_variant">#56635D</color>
+    <color name="app_outline">#E3DDD0</color>
+
+    <!-- Badges & Accents -->
+    <color name="star_gold">#D96B32</color>
+    <color name="badge_bg">#FDF0EA</color>
+    <color name="badge_text">#C4551E</color>
+</resources>

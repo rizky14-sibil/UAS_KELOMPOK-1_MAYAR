@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Ikon bawaan sistem dulu; nanti ganti dengan Vector Asset sendiri -->
+    <item
+        android:id="@+id/menu_jelajah"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Jelajah" />
+    <item
+        android:id="@+id/menu_favorit"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Favorit" />
+    <item
+        android:id="@+id/menu_pengaturan"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="Pengaturan" />
+</menu>

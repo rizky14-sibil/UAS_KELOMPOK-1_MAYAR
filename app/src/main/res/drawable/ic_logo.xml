@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Background: Deep Forest Green Rounded Square -->
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M 112,32 L 400,32 A 80,80 0 0,1 480,112 L 480,400 A 80,80 0 0,1 400,480 L 112,480 A 80,80 0 0,1 32,400 L 32,112 A 80,80 0 0,1 112,32 Z" />
+
+    <!-- Shadow Oval at Base -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:fillAlpha="0.75"
+        android:pathData="M 256,400 C 310,400 340,408 340,416 C 340,424 310,432 256,432 C 202,432 172,424 172,416 C 172,408 202,400 256,400 Z" />
+
+    <!-- Location Pin Body (Warm Ivory / Cream) -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M 256,96 C 185,96 128,153 128,224 C 128,290 200,370 256,396 C 312,370 384,290 384,224 C 384,153 327,96 256,96 Z" />
+
+    <!-- Fork Cutout inside Pin (Deep Forest Green Circle) -->
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M 256,152 C 216,152 184,184 184,224 C 184,264 216,296 256,296 C 296,296 328,264 328,224 C 328,184 296,152 256,152 Z" />
+
+    <!-- Fork Icon (Warm Ivory) in Center of Pin -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M 234,178 L 234,204 C 234,213 241,220 250,221 L 250,268 C 250,271 253,274 256,274 C 259,274 262,271 262,268 L 262,221 C 271,220 278,213 278,204 L 278,178 C 278,175 274,175 274,178 L 274,200 C 274,203 271,206 268,206 C 265,206 262,203 262,200 L 262,178 C 262,175 258,175 258,178 L 258,200 C 258,203 255,206 252,206 C 249,206 246,203 246,200 L 246,178 C 246,175 242,175 242,178 L 242,200 C 242,203 239,206 236,206 C 234,206 234,203 234,200 Z" />
+
+    <!-- Terracotta Orbit Swoosh Ring -->
+    <path
+        android:fillColor="#D96B32"
+        android:pathData="M 100,296 C 130,220 280,240 420,165 C 440,185 440,210 395,245 C 300,320 180,360 100,296 Z" />
+</vector>
